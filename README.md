@@ -11,7 +11,7 @@ Upload a file — PDF, Word, Excel, or a scanned image — and get back its extr
    - Word (`.docx`) → python-docx (paragraphs and table cells)
    - Excel (`.xlsx`) → openpyxl (calculated values, not formulas)
    - Images (PNG/JPEG/TIFF) → Tesseract OCR directly
-4. **Classify** — the extracted text (first 8,000 characters) is sent to Gemini, which returns a document type and a one-sentence reason.
+4. **Classify** — the extracted text (first 8,000 characters) is sent to Gemini, which returns a document type, a confidence score, and a one-sentence reason.
 
 ## Supported formats
 
@@ -81,6 +81,7 @@ Example response:
   "characters_read": 96,
   "classification": {
     "type": "other",
+    "confidence": 0.85,
     "reason": "The document text does not contain typical business or formal structure."
   }
 }
