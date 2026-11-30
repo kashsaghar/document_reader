@@ -9,7 +9,7 @@ from app.errors import DocumentError
 
 load_dotenv()
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 
 CATEGORIES = [
     "invoice", "contract", "report", "resume", "receipt",
