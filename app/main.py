@@ -32,5 +32,6 @@ async def analyze(file: UploadFile = File(...)):
         "filename": file.filename,
         "file_type": kind,
         "characters_read": len(text),
+        "extracted_text_preview": text[:500],
         "classification": result,
     }

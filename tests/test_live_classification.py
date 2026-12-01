@@ -23,11 +23,11 @@ def load_text(name: str) -> str:
 
 @requires_gemini_key
 def test_resume_classified_as_resume():
-    result = classify(load_text("Kashmala_Saghar_AI_Resume.pdf"))
+    result = classify(load_text("Kashmala_Saghar.pdf"))
     assert result["type"] == "resume"
 
 
 @requires_gemini_key
 def test_invoice_classified_as_invoice():
-    result = classify(load_text("Sample Vendor Invoice.pdf"))
+    result = classify(load_text("Sample Vendor.pdf"))
     assert result["type"] == "invoice"
